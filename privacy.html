@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Financial Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <p><a href="index.html">&larr; Back</a></p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: 22 May 2026</p>
+
+    <h2>1. Scope</h2>
+    <p>
+      Financial Tracker (the "Application") is a private, non-commercial Account Information Service operated by Lukas Medalinskas (the "Operator") in Vilnius, Lithuania. The Application is used solely by the Operator to view the Operator's own bank account data. There are no other end users.
+    </p>
+
+    <h2>2. Data Accessed</h2>
+    <p>
+      Through Enable Banking AS (a regulated PSD2 Account Information Service Provider), and only after the Operator provides explicit consent within the consenting bank's interface, the Application retrieves:
+    </p>
+    <ul>
+      <li>Account identifiers (IBAN, account name)</li>
+      <li>Account balances</li>
+      <li>Transaction history (date, amount, currency, counterparty, description)</li>
+    </ul>
+    <p>
+      The Application performs <strong>read-only</strong> access. It does not initiate payments, modify account data, or transmit any data back to the banks.
+    </p>
+
+    <h2>3. Storage</h2>
+    <p>
+      Retrieved data is stored locally in a PostgreSQL database on hardware controlled by the Operator. Data is not transmitted to any third party other than Enable Banking AS (acting as the regulated AISP intermediary between the banks and the Application) and the banks themselves.
+    </p>
+
+    <h2>4. Sharing</h2>
+    <p>
+      No data is shared with, sold to, or disclosed to any third party. There are no analytics, advertising, or tracking integrations. The Application is not made available to any other person.
+    </p>
+
+    <h2>5. Retention</h2>
+    <p>
+      Account and transaction data are retained for as long as the Operator finds them useful for personal financial tracking. The Operator may at any time:
+    </p>
+    <ul>
+      <li>Revoke consent through the relevant bank's interface,</li>
+      <li>Delete the local database,</li>
+      <li>Delete the Application entirely.</li>
+    </ul>
+
+    <h2>6. Legal Basis (GDPR)</h2>
+    <p>
+      Where applicable under Regulation (EU) 2016/679 (GDPR), the legal basis for processing is consent (Article 6(1)(a)) and legitimate interest of the data subject, who is also the Operator (Article 6(1)(f)). Because the Operator is the sole data subject, no separate data-subject rights mechanism is required; the Operator exercises control directly through database access.
+    </p>
+
+    <h2>7. Security</h2>
+    <p>
+      Private keys for the Enable Banking integration are stored locally with restricted file permissions and are not committed to version control. Database access is restricted to the Operator's machine.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      For any questions regarding this policy, contact: <a href="mailto:lukas.medalinskas@coingate.com">lukas.medalinskas@coingate.com</a>.
+    </p>
+  </main>
+</body>
+</html>
